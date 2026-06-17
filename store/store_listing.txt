@@ -1,0 +1,41 @@
+═══════════════════════════════════════════
+RUNEMATCH — PLAY STORE LISTING
+com.hilaryinov.runematch
+═══════════════════════════════════════════
+
+APP TITLE (max 50 chars):
+RuneMatch: Memory Pairs
+
+SHORT DESCRIPTION (max 80 chars):
+Flip the stones and pair the glowing ancient runes. 150 memory trials!
+
+FULL DESCRIPTION:
+🪨 FLIP. REMEMBER. PAIR THE RUNES. 🪨
+
+In a torchlit stone hall, rows of carved slates lie face-down. Beneath each one glows an ancient rune of the Elder Futhark. Flip two stones: match the runes and they stay alight — mismatch, and they fade back into stone. Pair them all to pass the trial.
+
+⚱️ HOW TO PLAY
+• Tap a stone to flip it and reveal its rune
+• Tap a second stone — matching runes lock in with a chime
+• Mismatched stones flip back: remember where they were!
+• Pair every rune to complete the trial
+• Beat the par attempt count for 3 stars
+
+🔥 FEATURES
+• 150 trials: Easy (6 pairs), Medium (8 pairs), Hard (10 pairs)
+• 16 authentic Elder Futhark runes, hand-carved stroke by stroke
+• Satisfying stone-flip animations and glowing matches
+• Sharpens real memory and concentration — great for all ages
+• Atmospheric torchlit visuals and a deep ambient soundtrack
+• Haptic feedback
+• 100% offline, no ads, no purchases, zero data collection
+
+🧠 THE OLDEST BRAIN GAME THERE IS
+Pairs has trained memories for generations — RuneMatch gives it weight, atmosphere, and 150 levels of rising challenge. Every trial uses a fresh rune set and layout, so your memory does the work, not your muscle memory.
+
+The hall is silent. The stones are waiting. 🪨🔥
+
+CATEGORY: Games > Puzzle
+CONTENT RATING: Everyone
+PRICE: Free
+TAGS: memory, pairs, match, cards, concentration, runes, brain, training, flip, nordic
